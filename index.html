@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Gane</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- //start screen -->
+        <div class="screen active" id="start-screen">
+            <h1>Start Time!</h1>
+            <p>Test your knowledge with these fun questions</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <!-- //question screens -->
+        <div class="screen" id="quiz-screen">
+            <div class="quize-header">
+                <h2 id="question-text">Here is the question</h2>
+                <div class="quiz-info">
+                    <p>Question <span id="current-question">1</span> of <span id="total-questions"></span></p>
+                    <p> Score: <span id="score"></span></p>
+                </div>
+            </div>
+            <div id="answer-container" class="answer-container">
+                <!-- Answer buttons will be inserted here from our js code later at some point -->
+
+
+            </div>
+
+            <!-- //progress bar screen -->
+            <div class="progress-bar">
+                <!-- Profress bar -->
+                <div id="progress" class="progress"></div>
+            </div>
+        </div>
+
+        <!-- result screen -->
+        <div class="screen" id="result-screen">
+            <h1>Quiz Result</h1>
+            <div class="result-info">
+                <p>You scored <span id="final-score">0</span> out of <span id="max-score">5</span> </p>
+                <div id="result-message">
+                    Good job !
+                </div>
+            </div>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="./scripts.js"></script>
+
+</body>
+
+</html>>
